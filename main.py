@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """Put our single line where the judge looks for it.
 
-The riddle's three clues land in one breath: the car is a token, the
-hotel sits on the board, and the bankruptcy is only in the game.
-One line, one answer — the game name up front, then the proof.
+The polished line keeps the riddle's three clues in one breath:
+the car token lands on a hotel, the rent cannot be paid, and
+the bankruptcy follows inside Monopoly.
 """
 
 import os
 
 _PARTS = (
-    "Monopoly: his car is a token",
-    "the hotel is on the board",
-    "and he's bankrupt in the game.",
+    "In Monopoly",
+    "his car token landed on a hotel he couldn't pay for",
+    "leaving him bankrupt.",
 )
 LINE = ", ".join(_PARTS)
 
